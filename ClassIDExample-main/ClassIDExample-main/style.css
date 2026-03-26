@@ -1,0 +1,46 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body {
+  font-family: Tahoma, san-serif;
+}
+
+.little {
+  width: 100px;
+}
+
+#big {
+  width: 400px;
+}
+
+.part1 { 
+  color: rgb(172, 164, 56);
+}
+
+.part2 { 
+  color: rgb(73, 10, 245);
+}
+
+.part3 { 
+  color: rgb(55, 216, 14);
+}
+
+@font-face {
+  font-family: Fja;
+  src: url(FjallaOne-Regular.ttf);
+}
+
+p {
+	font-family: Fja;
+}
+
+.important {
+  border-style: dotted;
+  border-width: 10PX;
+  border-color: blueviolet;
+}
+
+.highlight {
+  background-color: rgb(245, 30, 30);
+}
